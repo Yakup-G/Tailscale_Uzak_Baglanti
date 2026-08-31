@@ -2,6 +2,8 @@
 
 PLC sistemleri için otomatik Tailscale VPN kurulum aracı.
 
+**Repo:** [Yakup-G/Tailscale_Uzak_Baglanti](https://github.com/Yakup-G/Tailscale_Uzak_Baglanti)
+
 > Bu proje, [Görkem Güray](https://github.com/GorkemGuray)'ın [Tailscale-Auto-VPN](https://github.com/GorkemGuray/Tailscale-Auto-VPN) çalışmasından referans alınarak geliştirilmiştir.
 
 ## 🚀 Hızlı Kurulum
@@ -9,10 +11,8 @@ PLC sistemleri için otomatik Tailscale VPN kurulum aracı.
 PowerShell'i **Yönetici olarak** açın ve aşağıdaki komutu çalıştırın:
 
 ```powershell
-irm https://raw.githubusercontent.com/KULLANICI_ADINIZ/REPO_ADINIZ/main/kurulum.ps1 | iex
+irm https://raw.githubusercontent.com/Yakup-G/Tailscale_Uzak_Baglanti/main/kurulum.ps1 | iex
 ```
-
-> Not: Yukarıdaki linki kendi GitHub kullanıcı adınız ve repo adınızla güncelleyin.
 
 ## 📋 Ne Yapar?
 
